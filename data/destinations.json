@@ -1,0 +1,211 @@
+[
+  {
+    "name": "Murree",
+    "region": "Punjab",
+    "category": "Mountains",
+    "transport_per_person": 1800,
+    "room_per_night": 4500,
+    "food_per_person_day": 1800,
+    "activities_misc_per_person": 1800,
+    "room_capacity": 4,
+    "travel_categories": [
+      "Budget",
+      "Standard",
+      "Premium"
+    ],
+    "transport_options": [
+      "Bus",
+      "Car"
+    ],
+    "accommodation_options": [
+      "Guest House",
+      "Hotel",
+      "Resort"
+    ]
+  },
+  {
+    "name": "Nathiagali",
+    "region": "Khyber Pakhtunkhwa",
+    "category": "Mountains",
+    "transport_per_person": 2200,
+    "room_per_night": 5000,
+    "food_per_person_day": 1900,
+    "activities_misc_per_person": 2000,
+    "room_capacity": 4,
+    "travel_categories": [
+      "Budget",
+      "Standard",
+      "Premium"
+    ],
+    "transport_options": [
+      "Bus",
+      "Car"
+    ],
+    "accommodation_options": [
+      "Guest House",
+      "Hotel"
+    ]
+  },
+  {
+    "name": "Swat",
+    "region": "Khyber Pakhtunkhwa",
+    "category": "Mountains",
+    "transport_per_person": 3000,
+    "room_per_night": 5000,
+    "food_per_person_day": 1700,
+    "activities_misc_per_person": 2200,
+    "room_capacity": 4,
+    "travel_categories": [
+      "Budget",
+      "Standard",
+      "Premium"
+    ],
+    "transport_options": [
+      "Bus",
+      "Car"
+    ],
+    "accommodation_options": [
+      "Guest House",
+      "Hotel",
+      "Resort"
+    ]
+  },
+  {
+    "name": "Kalam",
+    "region": "Khyber Pakhtunkhwa",
+    "category": "Mountains",
+    "transport_per_person": 3800,
+    "room_per_night": 5500,
+    "food_per_person_day": 1800,
+    "activities_misc_per_person": 2500,
+    "room_capacity": 4,
+    "travel_categories": [
+      "Standard",
+      "Premium"
+    ],
+    "transport_options": [
+      "Bus",
+      "Car"
+    ],
+    "accommodation_options": [
+      "Hotel",
+      "Resort"
+    ]
+  },
+  {
+    "name": "Hunza",
+    "region": "Gilgit-Baltistan",
+    "category": "Mountains",
+    "transport_per_person": 8500,
+    "room_per_night": 7000,
+    "food_per_person_day": 2200,
+    "activities_misc_per_person": 3500,
+    "room_capacity": 3,
+    "travel_categories": [
+      "Standard",
+      "Premium"
+    ],
+    "transport_options": [
+      "Bus",
+      "Car",
+      "Flight"
+    ],
+    "accommodation_options": [
+      "Hotel",
+      "Resort"
+    ]
+  },
+  {
+    "name": "Skardu",
+    "region": "Gilgit-Baltistan",
+    "category": "Lakes & Nature",
+    "transport_per_person": 9000,
+    "room_per_night": 7500,
+    "food_per_person_day": 2300,
+    "activities_misc_per_person": 4000,
+    "room_capacity": 3,
+    "travel_categories": [
+      "Standard",
+      "Premium"
+    ],
+    "transport_options": [
+      "Bus",
+      "Car",
+      "Flight"
+    ],
+    "accommodation_options": [
+      "Hotel",
+      "Resort"
+    ]
+  },
+  {
+    "name": "Naran",
+    "region": "Khyber Pakhtunkhwa",
+    "category": "Lakes & Nature",
+    "transport_per_person": 4200,
+    "room_per_night": 6000,
+    "food_per_person_day": 1900,
+    "activities_misc_per_person": 2800,
+    "room_capacity": 4,
+    "travel_categories": [
+      "Budget",
+      "Standard",
+      "Premium"
+    ],
+    "transport_options": [
+      "Bus",
+      "Car"
+    ],
+    "accommodation_options": [
+      "Guest House",
+      "Hotel"
+    ]
+  },
+  {
+    "name": "Lahore",
+    "region": "Punjab",
+    "category": "Historical Places",
+    "transport_per_person": 1600,
+    "room_per_night": 5000,
+    "food_per_person_day": 2000,
+    "activities_misc_per_person": 1800,
+    "room_capacity": 4,
+    "travel_categories": [
+      "Budget",
+      "Standard",
+      "Premium"
+    ],
+    "transport_options": [
+      "Bus",
+      "Car",
+      "Train"
+    ],
+    "accommodation_options": [
+      "Guest House",
+      "Hotel"
+    ]
+  },
+  {
+    "name": "Islamabad",
+    "region": "Islamabad Capital Territory",
+    "category": "Historical Places",
+    "transport_per_person": 1200,
+    "room_per_night": 6500,
+    "food_per_person_day": 2300,
+    "activities_misc_per_person": 2200,
+    "room_capacity": 4,
+    "travel_categories": [
+      "Budget",
+      "Standard",
+      "Premium"
+    ],
+    "transport_options": [
+      "Bus",
+      "Car"
+    ],
+    "accommodation_options": [
+      "Guest House",
+      "Hotel"
+    ]
+  }
+]

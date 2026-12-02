@@ -1,0 +1,25 @@
+[
+  {
+    "budget": 50000.0,
+    "travellers": 2,
+    "destination": "Murree",
+    "departure_city": "Lahore",
+    "days": 3,
+    "nights": 2,
+    "travel_category": "Standard",
+    "transportation": "Bus",
+    "accommodation": "Hotel",
+    "confirmed": true,
+    "costs": {
+      "transportation": 3600.0,
+      "rooms": 1,
+      "accommodation": 9000.0,
+      "food": 10800,
+      "activities_misc": 3600,
+      "emergency": 2700.0,
+      "subtotal": 27000.0,
+      "total": 29700.0,
+      "per_person": 14850.0
+    }
+  }
+]
